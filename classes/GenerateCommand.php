@@ -299,7 +299,6 @@ final class GenerateCommand extends AbstractCommand implements IOutputPathBuilde
             CURLOPT_RETURNTRANSFER => true
         ]);
         $content = curl_exec($ch);
-        curl_close($ch);
         if ($content === false) {
             throw new Exception("Failed to fetch JSON file");
         }
